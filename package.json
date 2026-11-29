@@ -19,20 +19,20 @@
     "cannon-es": "^0.20.0",
     "cn": "^0.5.2",
     "es-toolkit": "^1.53.2",
-    "lucide-preact": "^1.68.0",
-    "preact": "^11.1.1",
+    "lucide-preact": "^1.83.0",
+    "preact": "^11.2.0",
     "three": "^0.187.0",
     "wouter-preact": "^3.13.0"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
-    "@tailwindcss/vite": "^4.3.4",
-    "@types/node": "^26.6.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
     "@types/three": "^0.187.0",
-    "oxfmt": "^0.76.0",
-    "oxlint": "^1.91.0",
-    "tailwindcss": "^4.3.4",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   }
 }
