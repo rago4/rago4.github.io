@@ -38,12 +38,11 @@ the entry point to this content.
 - Follow a vertical slice file structure: colocate each project's components,
   logic, styles, and other implementation files within its own directory rather
   than grouping the whole application by technical layer.
-- Keep each project's code scope independent. Projects may share a
-  `package.json`, dependencies, and tooling, but sharing implementation code is
-  not required.
-- Duplication between projects is acceptable. For example, each project may
-  have its own navigation. Extract shared code only when it represents a shared
-  concept and improves maintainability without unnecessarily coupling projects.
+- Keep project-specific code in each project's directory. Duplication is
+  acceptable when projects have different needs.
+- Use `src/shared/` for code that multiple projects use when it represents the
+  same concept and sharing it improves maintainability. Shared code should remain
+  independent of individual projects.
 
 # Code
 

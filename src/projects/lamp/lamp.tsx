@@ -10,8 +10,8 @@ import {
   Sun,
 } from "lucide-preact";
 import { useCallback, useEffect, useRef, useState } from "preact/hooks";
-import { usePageTitle } from "@/use-page-title.ts";
-import { useScreenWakeLock } from "./use-screen-wake-lock.ts";
+import { usePageTitle } from "@/shared/use-page-title.ts";
+import { useScreenWakeLock } from "@/shared/use-screen-wake-lock.ts";
 
 const modes = [
   {
@@ -44,7 +44,7 @@ export function Lamp() {
   const [fullscreen, setFullscreen] = useState(false);
   const [fullscreenRequest, setFullscreenRequest] = useState<"idle" | "pending" | "failed">("idle");
   const [controlsVisible, setControlsVisible] = useState(true);
-  useScreenWakeLock();
+  useScreenWakeLock(true);
   const controls = useRef<HTMLElement>(null);
   const controlsToggle = useRef<HTMLButtonElement>(null);
   const surface = useRef<HTMLDivElement>(null);

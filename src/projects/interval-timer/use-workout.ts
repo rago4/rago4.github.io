@@ -1,4 +1,5 @@
 import { useEffect, useReducer, useRef, useState } from "preact/hooks";
+import { useScreenWakeLock } from "@/shared/use-screen-wake-lock.ts";
 
 type WorkoutState =
   | { status: "ready" | "paused" | "stopped" | "complete"; elapsed: number }
@@ -56,6 +57,8 @@ export function useWorkout(duration: number, rounds: number) {
   const { status, elapsed } = state;
   const started = state.status === "running" ? state.started : null;
   const offset = state.status === "running" ? state.offset : 0;
+
+  useScreenWakeLock(status === "running");
 
   function silence() {
     tone.current?.stop();
