@@ -1,20 +1,7 @@
-import {
-  ArrowRight,
-  ArrowUpRight,
-  ChartNoAxesCombined,
-  LampDesk,
-  Pizza,
-  Timer,
-} from "lucide-preact";
+import { ArrowRight, ArrowUpRight, LampDesk, Pizza, Timer } from "lucide-preact";
 import { usePageTitle } from "@/shared/use-page-title.ts";
 
 const projects = [
-  {
-    name: "Workout tracker",
-    href: "#/workout-tracker",
-    icon: ChartNoAxesCombined,
-    description: "A record of my kettlebell workouts, gym sessions, and occasional runs.",
-  },
   {
     name: "Interval timer",
     href: "#/interval-timer",
