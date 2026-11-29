@@ -2,7 +2,7 @@ import { cn } from "cn";
 import dayjs from "dayjs";
 import { ArrowLeft, CalendarDays } from "lucide-preact";
 import { useState } from "preact/hooks";
-import { usePageTitle } from "@/use-page-title.ts";
+import { usePageTitle } from "@/shared/use-page-title.ts";
 import rawData from "./activity-data.json";
 import {
   calendarWeeks,

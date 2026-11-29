@@ -6,7 +6,7 @@ import {
   Pizza,
   Timer,
 } from "lucide-preact";
-import { usePageTitle } from "@/use-page-title.ts";
+import { usePageTitle } from "@/shared/use-page-title.ts";
 
 const projects = [
   {
